@@ -3,7 +3,7 @@
 # The distributable package lives in `kit/pyproject.toml` and stays there: it is built and
 # published from `kit/`, and it must keep declaring zero runtime dependencies. This file exists
 # because ruff, mypy and coverage resolve their configuration from the nearest pyproject.toml
-# above each file, and half this repository (`scripts/`, `eval/`, `tests/`, `plugins/`) sits
+# above each file, and half this repository (`scripts/`, `eval/`, `tests/`, `claude/`, `codex/`) sits
 # outside `kit/`. Without a root config those files would be linted with defaults that disagree
 # with the ones `kit/` is held to.
 #

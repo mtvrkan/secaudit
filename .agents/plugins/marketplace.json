@@ -8,7 +8,7 @@
       "name": "secaudit",
       "source": {
         "source": "local",
-        "path": "./plugins/secaudit/codex"
+        "path": "./codex"
       },
       "policy": {
         "installation": "AVAILABLE",

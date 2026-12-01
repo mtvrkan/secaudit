@@ -189,7 +189,7 @@ codex plugin add secaudit@secaudit-kit
 
 Codex, bir eklentinin hook'unu siz `/hooks` içinde inceleyene kadar çalıştırmaz; doğrulayıcı
 ajan da ayrıca kurulur. İki adım ve neyin neye karşılık geldiği:
-[`plugins/secaudit/codex/README.md`](plugins/secaudit/codex/README.md).
+[`codex/README.md`](codex/README.md).
 
 ## Kullanım
 

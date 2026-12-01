@@ -19,8 +19,8 @@ import re
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PLUGIN = os.path.join(REPO, "plugins", "secaudit", "claude")
-CODEX = os.path.join(REPO, "plugins", "secaudit", "codex")
+PLUGIN = os.path.join(REPO, "claude")
+CODEX = os.path.join(REPO, "codex")
 SKILL = os.path.join(PLUGIN, "skills", "security-audit", "SKILL.md")
 REFS = os.path.join(PLUGIN, "skills", "security-audit", "references")
 MARKETPLACE = os.path.join(REPO, ".claude-plugin", "marketplace.json")

@@ -4,8 +4,8 @@
     python3 scripts/gen_codex.py            # write the generated files
     python3 scripts/gen_codex.py --check    # exit 1 if any of them is stale; writes nothing
 
-The kit is authored once, in Claude Code's formats, under `plugins/secaudit/claude/`. The Codex
-plugin under `plugins/secaudit/codex/` is a second plugin root, and a plugin may only load what
+The kit is authored once, in Claude Code's formats, under `claude/`. The Codex
+plugin under `codex/` is a second plugin root, and a plugin may only load what
 is inside its own root — so everything Codex needs is written there by this script:
 
   claude/skills/**            ->  codex/skills/**                        copied byte for byte
@@ -35,7 +35,7 @@ otherwise; the authorization hook is the deterministic layer in both harnesses.
 
 WHY THE AGENT IS NOT LOADED FROM THE PLUGIN. Codex discovers custom agents in
 `$CODEX_HOME/agents/` and in a project's `.codex/agents/`, not inside a plugin. The generated
-`.toml` is therefore installed by `plugins/secaudit/codex/install.py`, and every generated skill
+`.toml` is therefore installed by `codex/install.py`, and every generated skill
 names the fallback for a session that does not have it.
 """
 from __future__ import annotations
@@ -46,8 +46,8 @@ import re
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CLAUDE_REL = "plugins/secaudit/claude"
-CODEX_REL = "plugins/secaudit/codex"
+CLAUDE_REL = "claude"
+CODEX_REL = "codex"
 CLAUDE = os.path.join(REPO, *CLAUDE_REL.split("/"))
 
 SCRIPT = "scripts/gen_codex.py"
